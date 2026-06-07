@@ -23,4 +23,4 @@ A personal portfolio website showcasing my skills, projects, and contact informa
 - Personal branding online
 
 ## Live Deployment
-🔗 [View Live Site](https://yourusername.github.io/portfolio/)
+🔗 [View Live Site](https://shardaadke.github.io/portfolio/index.html)
